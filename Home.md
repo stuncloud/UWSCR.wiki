@@ -1,1 +1,8 @@
-Welcome to the UWSCR wiki!
+UWSCRのwikiです
+
+[[実装状況]]
+
+ヘルプ
+----
+
+- [[スクリプト構文]]
