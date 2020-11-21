@@ -5,31 +5,32 @@
     - [[新構文使用例]]
 - ビルトイン関数
     - [[文字列操作関数]]
-        - [[LENGTH|文字列操作関数#LENGTH]]
-            - [[LENGTHB|文字列操作関数#LENGTHB]]
-            - [[LENGTHS|文字列操作関数#LENGTHS]]
+        - [[LENGTH|文字列操作関数#LENGTH]] `0.0.2`
+            - [[LENGTHB|文字列操作関数#LENGTHB]] `0.0.2`
+            - [[LENGTHS|文字列操作関数#LENGTHS]] `0.0.2`
         - [[正規表現|文字列操作関数#正規表現]]
-            - [[NEWRE|文字列操作関数#NEWRE]]
-            - [[REGEX|文字列操作関数#REGEX]]
-            - [[TESTRE|文字列操作関数#TESTRE]]
-            - [[MATCH|文字列操作関数#MATCH]]
-        - [[REPLACE|文字列操作関数#REPLACE]]
-            - [[CHGMOJ|文字列操作関数#CHGMOJ]]
+            - [[NEWRE|文字列操作関数#NEWRE]] `0.0.5`
+            - [[REGEX|文字列操作関数#REGEX]] `0.0.5`
+            - [[TESTRE|文字列操作関数#TESTRE]] `0.0.5`
+            - [[MATCH|文字列操作関数#MATCH]] `0.0.5`
+        - [[REPLACE|文字列操作関数#REPLACE]] `0.0.5`
+            - [[CHGMOJ|文字列操作関数#CHGMOJ]] `0.0.5`
     - [[ウィンドウ操作関数]]
-        - [[GETID|ウィンドウ操作関数#GETID]]
+        - [[GETID|ウィンドウ操作関数#GETID]] `0.0.4`
             - [[特定ウィンドウ指定|ウィンドウ操作関数#特定ウィンドウ指定]]
-        - [[CTRLWIN|ウィンドウ操作関数#CTRLWIN]]
-        - [[STATUS|ウィンドウ操作関数#STATUS]]
-        - [[MONITOR|ウィンドウ操作関数#MONITOR]]
+        - [[CTRLWIN|ウィンドウ操作関数#CTRLWIN]] `0.0.5`
+        - [[STATUS|ウィンドウ操作関数#STATUS]] `0.0.5`
+        - [[MONITOR|ウィンドウ操作関数#MONITOR]] `0.0.5`
         - [[ウィンドウ関数低レベル|ウィンドウ操作関数#ウィンドウ関数低レベル]]
-            - [[MMV|ウィンドウ操作関数#MMV]]
-            - [[BTN|ウィンドウ操作関数#BTN]]
-            - [[KBD|ウィンドウ操作関数#KBD]]
-            - [[ACW|ウィンドウ操作関数#ACW]]
+            - [[MMV|ウィンドウ操作関数#MMV]] `0.0.4`
+            - [[BTN|ウィンドウ操作関数#BTN]] `0.0.4`
+            - [[KBD|ウィンドウ操作関数#KBD]] `0.0.4`
+            - [[ACW|ウィンドウ操作関数#ACW]] `0.0.4`
     - [[制御関数]]
-        - [[SLEEP|制御関数#SLEEP]]
-        - [[EVAL|制御関数#EVAL]]
+        - [[SLEEP|制御関数#SLEEP]] `0.0.4`
+        - [[EVAL|制御関数#EVAL]] `0.0.2`
     - [[システム関数]]
-        - [[IDTOHND|システム関数#IDTOHND]]
-        - [[HNDTOID|システム関数#HNDTOID]]
+        - [[IDTOHND|システム関数#IDTOHND]] `0.0.4`
+        - [[HNDTOID|システム関数#HNDTOID]] `0.0.4`
+        - [[KINDOFOS|システム関数#KINDOFOS]] `0.0.6`
 - [[REPL]]
