@@ -33,4 +33,5 @@
         - [[IDTOHND|システム関数#IDTOHND]] `0.0.4`
         - [[HNDTOID|システム関数#HNDTOID]] `0.0.4`
         - [[KINDOFOS|システム関数#KINDOFOS]] `0.0.7`
+        - [[ENV|システム関数#ENV]] `0.0.6`
 - [[REPL]]
