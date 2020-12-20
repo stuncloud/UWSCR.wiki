@@ -34,5 +34,7 @@
         - [[HNDTOID|システム関数#HNDTOID]] `0.0.4`
         - [[KINDOFOS|システム関数#KINDOFOS]] `0.0.7`
         - [[ENV|システム関数#ENV]] `0.0.6`
+        - [[EXEC|システム関数#EXEC]] `0.1.1`
+        - [[SHEXEC|システム関数#SHEXEC]] `0.1.1`
 - [[特集変数]]
 - [[REPL]]
