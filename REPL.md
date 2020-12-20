@@ -9,8 +9,13 @@ uwscr.exe --repl
 uwscr.exe -r
 ```
 
-`--repl`または`-r`を付与するとREPLモードで実行されます
+`--repl`または`-r`を付与するとREPLモードで実行されます  
+読み込ませたいスクリプトファイルを指定することで、module等を事前に読み込ませた状態で起動します
 
+```
+uwscr.exe --repl path\to\script.uws
+uwscr.exe -r path\to\script.uws
+```
 
 使い方
 ----
