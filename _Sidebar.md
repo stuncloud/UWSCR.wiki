@@ -31,6 +31,7 @@
     - [[制御関数]]
         - [[SLEEP|制御関数#SLEEP]] `0.0.4`
         - [[EVAL|制御関数#EVAL]] `0.0.2`
+        - [[RAISE|制御関数#RAISE]] `0.1.5`
     - [[システム関数]]
         - [[IDTOHND|システム関数#IDTOHND]] `0.0.4`
         - [[HNDTOID|システム関数#HNDTOID]] `0.0.4`
