@@ -6,12 +6,16 @@ UWSCRのwikiです
 ※ 現時点ではPowerShellやコマンドプロンプトからの実行を推奨します
 
 ```powershell
-uwscr FILE                   : スクリプトの実行
-uwscr [(-r|--repl) [FILE]]   : Replを起動 (スクリプトを指定するとそれを実行してから起動)
-uwscr (-a|--ast) FILE        : スクリプトの構文木を出力
-uwscr (-h|--help)            : このヘルプを表示
-uwscr (-v|--version)         : UWSCRのバージョンを表示
-uwscr (-o|--online-help)     : オンラインヘルプを表示
+uwscr FILE                       : スクリプトの実行
+uwscr FILE [param1, param2, ...] : パラメータ付きでスクリプトを実行
+uwscr [(-r|--repl) [FILE]]       : Replを起動 (スクリプトを指定するとそれを実行してから起動)
+uwscr (-a|--ast) FILE            : スクリプトの構文木を出力
+uwscr --ast-force FILE           : 解析エラーの場合も構文木を出力する
+uwscr (-l|--lib) FILE            : スクリプトからuwslファイルを生成する
+uwscr (-s|--settings)            : 設定ファイル(settings.json)を開く
+uwscr (-h|--help)                : ヘルプを表示
+uwscr (-v|--version)             : UWSCRのバージョンを表示
+uwscr (-o|--online-help)         : オンラインヘルプを表示
 ```
 
 スクリプトファイルのエンコーディング
@@ -36,6 +40,7 @@ uwscr (-o|--online-help)     : オンラインヘルプを表示
     - [[数学関数]]
 - [[特殊変数]]
 - [[REPL]]
+- [[設定ファイル]]
 
 コミュニティ
 ----
