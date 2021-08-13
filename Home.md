@@ -12,6 +12,7 @@ uwscr [(-r|--repl) [FILE]]       : Replを起動 (スクリプトを指定する
 uwscr (-a|--ast) FILE            : スクリプトの構文木を出力
 uwscr --ast-force FILE           : 解析エラーの場合も構文木を出力する
 uwscr (-l|--lib) FILE            : スクリプトからuwslファイルを生成する
+uwscr (-c|--code) CODE           : 渡された文字列を評価して実行する
 uwscr (-s|--settings)            : 設定ファイル(settings.json)を開く
 uwscr (-h|--help)                : ヘルプを表示
 uwscr (-v|--version)             : UWSCRのバージョンを表示
