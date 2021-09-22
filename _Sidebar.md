@@ -5,7 +5,7 @@
     - [[新構文使用例]]
 - ビルトイン関数
     - [[文字列操作関数]]
-        - [[LENGTH|文字列操作関数#LENGTH]] `0.1.9`
+        - [[LENGTH|文字列操作関数#LENGTH]] `0.2.0`
             - [[LENGTHB|文字列操作関数#LENGTHB]] `0.1.9`
             - [[LENGTHU|文字列操作関数#LENGTHU]] `0.1.9`
         - [[正規表現|文字列操作関数#正規表現]]
@@ -41,8 +41,13 @@
         - [[ENV|システム関数#ENV]] `0.0.6`
         - [[EXEC|システム関数#EXEC]] `0.1.1`
         - [[SHEXEC|システム関数#SHEXEC]] `0.1.1`
+        - [[type_of|システム関数#type_of]] 
     - [[数学関数]]
         - [[ISNAN|数学関数#ISNAN]] `0.1.6`
+    - [[COMオブジェクト]]
+        - [[CREATEOLEOBJ|COMオブジェクト#CREATEOLEOBJ]] `0.2.0`
+        - [[VARTYPE|COMオブジェクト#VARTYPE]] `0.2.0`
+        - [[SAFEARRAY|COMオブジェクト#SAFEARRAY]] `0.2.0`
 - [[特殊変数]]
 - [[REPL]]
 - [[設定ファイル]]
