@@ -48,6 +48,36 @@
         - [[CREATEOLEOBJ|COMオブジェクト#CREATEOLEOBJ]] `0.2.0`
         - [[VARTYPE|COMオブジェクト#VARTYPE]] `0.2.0`
         - [[SAFEARRAY|COMオブジェクト#SAFEARRAY]] `0.2.0`
+    - [[ブラウザ操作]]
+        - [[BrowserControl|ブラウザ操作#BrowserControl]] `0.2.1`
+        - [[Browserオブジェクト|ブラウザ操作#Browserオブジェクト]]
+            - [[プロパティ|ブラウザ操作#プロパティ]]
+                - [[document|ブラウザ操作#document]] `0.2.1`
+                - [[url|ブラウザ操作#url]] `0.2.1`
+                - [[source|ブラウザ操作#source]] `0.2.1`
+                - [[pageid|ブラウザ操作#pageid]] `0.2.1`
+            - [[メソッド|ブラウザ操作#メソッド]] 
+                - [[windowid|ブラウザ操作#windowid]] `0.2.1`
+                - [[navigate|ブラウザ操作#navigate]] `0.2.1`
+                - [[reload|ブラウザ操作#reload]] `0.2.1`
+                - [[close|ブラウザ操作#close]] `0.2.1`
+                - [[gettabs|ブラウザ操作#gettabs]] `0.2.1`
+                - [[newtab|ブラウザ操作#newtab]] `0.2.1`
+                - [[switchtab|ブラウザ操作#switchtab]] `0.2.1`
+                - [[execute|ブラウザ操作#execute]] `0.2.1`
+        - [[Elementオブジェクト|ブラウザ操作#Elementオブジェクト]]
+            - [[属性値の取得・変更|ブラウザ操作#属性値の取得・変更]] `0.2.1`
+            - [[プロパティの取得・変更|ブラウザ操作#プロパティの取得・変更]] `0.2.1`
+            - [[メソッド|ブラウザ操作#メソッド]] 
+                - [[queryselector|ブラウザ操作#queryselector]] `0.2.1`
+                - [[queryselectorall|ブラウザ操作#queryselectorall]] `0.2.1`
+                - [[focus|ブラウザ操作#focus]] `0.2.1`
+                - [[input|ブラウザ操作#input]] `0.2.1`
+                - [[clear|ブラウザ操作#clear]] `0.2.1`
+                - [[setfile|ブラウザ操作#setfile]] `0.2.1`
+                - [[click|ブラウザ操作#click]] `0.2.1`
+                - [[select|ブラウザ操作#select]] `0.2.1`
+                - [[execute|ブラウザ操作#execute]] `0.2.1`
 - [[特殊変数]]
 - [[REPL]]
 - [[設定ファイル]]

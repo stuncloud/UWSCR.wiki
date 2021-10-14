@@ -6,17 +6,20 @@ UWSCRのwikiです
 ※ 現時点ではPowerShellやコマンドプロンプトからの実行を推奨します
 
 ```powershell
-uwscr FILE                       : スクリプトの実行
-uwscr FILE [param1, param2, ...] : パラメータ付きでスクリプトを実行
-uwscr [(-r|--repl) [FILE]]       : Replを起動 (スクリプトを指定するとそれを実行してから起動)
-uwscr (-a|--ast) FILE            : スクリプトの構文木を出力
-uwscr --ast-force FILE           : 解析エラーの場合も構文木を出力する
-uwscr (-l|--lib) FILE            : スクリプトからuwslファイルを生成する
-uwscr (-c|--code) CODE           : 渡された文字列を評価して実行する
-uwscr (-s|--settings)            : 設定ファイル(settings.json)を開く
-uwscr (-h|--help)                : ヘルプを表示
-uwscr (-v|--version)             : UWSCRのバージョンを表示
-uwscr (-o|--online-help)         : オンラインヘルプを表示
+  uwscr FILE                   : スクリプトの実行
+  uwscr FILE [params]          : パラメータ付きスクリプトの実行
+                                 半角スペース区切りで複数指定可能
+                                 スクリプトからはPARAM_STRで値を取得
+  uwscr [(-r|--repl) [FILE]]   : Replを起動 (スクリプトを指定するとそれを実行してから起動)
+  uwscr (-a|--ast) FILE        : スクリプトの構文木を出力
+  uwscr --ast-force FILE       : 構文エラーでも構文木を出力
+  uwscr (-l|--lib) FILE        : スクリプトからuwslファイルを生成する
+  uwscr (-c|--code) CODE       : 渡された文字列を評価して実行する
+  uwscr (-s|--settings)        : 設定ファイル(settings.json)を開く
+  uwscr --schema [DIR]         : 設定ディレクトリにjson schemaファイル(uwscr-settings-schema.json)を出力する
+  uwscr (-h|--help|-?|/?)      : このヘルプを表示
+  uwscr (-v|--version)         : UWSCRのバージョンを表示
+  uwscr (-o|--online-help)     : オンラインヘルプを表示
 ```
 
 スクリプトファイルのエンコーディング
@@ -40,6 +43,7 @@ uwscr (-o|--online-help)         : オンラインヘルプを表示
     - [[システム関数]]
     - [[数学関数]]
     - [[COMオブジェクト]]
+    - [[ブラウザ操作]]
 - [[特殊変数]]
 - [[REPL]]
 - [[設定ファイル]]
