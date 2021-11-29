@@ -16,7 +16,7 @@ UWSCRのwikiです
   uwscr (-l|--lib) FILE        : スクリプトからuwslファイルを生成する
   uwscr (-c|--code) CODE       : 渡された文字列を評価して実行する
   uwscr (-s|--settings)        : 設定ファイル(settings.json)を開く
-  uwscr --schema [DIR]         : 設定ディレクトリにjson schemaファイル(uwscr-settings-schema.json)を出力する
+  uwscr --schema [DIR]         : 指定ディレクトリにjson schemaファイル(uwscr-settings-schema.json)を出力する
   uwscr (-h|--help|-?|/?)      : このヘルプを表示
   uwscr (-v|--version)         : UWSCRのバージョンを表示
   uwscr (-o|--online-help)     : オンラインヘルプを表示
@@ -41,12 +41,14 @@ UWSCRのwikiです
     - [[ウィンドウ操作関数]]
     - [[制御関数]]
     - [[システム関数]]
+    - [[配列関数]]
     - [[数学関数]]
     - [[COMオブジェクト]]
     - [[ブラウザ操作]]
 - [[特殊変数]]
 - [[REPL]]
 - [[設定ファイル]]
+- [[ビルド方法]]
 
 コミュニティ
 ----
