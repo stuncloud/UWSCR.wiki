@@ -43,7 +43,14 @@
         - [[EXEC|システム関数#EXEC]] `0.1.1`
         - [[SHEXEC|システム関数#SHEXEC]] `0.1.1`
         - [[WMI|システム関数#WMI]] `0.3.0`
+        - [[CMD|システム関数#CMD]] `0.4.0`
+        - [[POWERSHELL|システム関数#POWERSHELL]] `0.4.0`
+        - [[PWSH|システム関数#PWSH]] `0.4.0`
         - [[type_of|システム関数#type_of]] 
+    - [[ダイアログ]]
+        - [[MSGBOX|ダイアログ#MSGBOX]] `0.4.0`
+        - [[INPUT|ダイアログ#INPUT]] `0.4.0`
+        - [[LOGPRINT|ダイアログ#LOGPRINT]] `0.4.0`
     - [[配列関数]]
         - [[JOIN|配列関数#JOIN]] `0.3.0`
     - [[数学関数]]
