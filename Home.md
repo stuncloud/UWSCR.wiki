@@ -4,20 +4,26 @@ UWSCRのwikiです
 ----
 
 ```powershell
-  uwscr FILE                   : スクリプトの実行
-  uwscr FILE [params]          : パラメータ付きスクリプトの実行
-                                 半角スペース区切りで複数指定可能
-                                 スクリプトからはPARAM_STRで値を取得
-  uwscr [(-r|--repl) [FILE]]   : Replを起動 (スクリプトを指定するとそれを実行してから起動)
-  uwscr (-a|--ast) FILE        : スクリプトの構文木を出力
-  uwscr --ast-force FILE       : 構文エラーでも構文木を出力
-  uwscr (-l|--lib) FILE        : スクリプトからuwslファイルを生成する
-  uwscr (-c|--code) CODE       : 渡された文字列を評価して実行する
-  uwscr (-s|--settings)        : 設定ファイル(settings.json)を開く
-  uwscr --schema [DIR]         : 指定ディレクトリにjson schemaファイル(uwscr-settings-schema.json)を出力する
-  uwscr (-h|--help|-?|/?)      : このヘルプを表示
-  uwscr (-v|--version)         : UWSCRのバージョンを表示
-  uwscr (-o|--online-help)     : オンラインヘルプを表示
+uwscr 0.4.0
+
+Usage:
+  uwscr FILE                     : スクリプトの実行
+  uwscr FILE [params]            : パラメータ付きスクリプトの実行
+                                   半角スペース区切りで複数指定可能
+                                   スクリプトからはPARAM_STRで値を取得
+  uwscr [(-r|--repl) [FILE]]     : Replを起動 (スクリプトを指定するとそれを実行してから起動)
+  uwscr (-a|--ast) FILE          : スクリプトの構文木を出力
+  uwscr --ast-force FILE         : 構文エラーでも構文木を出力
+  uwscr (-l|--lib) FILE          : スクリプトからuwslファイルを生成する
+  uwscr (-c|--code) CODE         : 渡された文字列を評価して実行する
+  uwscr (-s|--settings) [OPTION] : 設定ファイル(settings.json)を開く
+                        省略時     設定ファイルが存在しない場合は新規に作成する
+                        init       設定ファイルを初期化する
+                        merge      既存の設定を可能な限り復元し新たな設定ファイルを作成する
+  uwscr --schema [DIR]           : 指定ディレクトリにjson schemaファイル(uwscr-settings-schema.json)を出力する
+  uwscr (-h|--help|-?|/?)        : このヘルプを表示
+  uwscr (-v|--version)           : UWSCRのバージョンを表示
+  uwscr (-o|--online-help)       : オンラインヘルプを表示
 ```
 
 スクリプトファイルのエンコーディング
