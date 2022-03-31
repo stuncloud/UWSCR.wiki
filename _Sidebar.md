@@ -51,6 +51,10 @@
         - [[MSGBOX|ダイアログ#MSGBOX]] `0.4.0`
         - [[INPUT|ダイアログ#INPUT]] `0.4.0`
         - [[LOGPRINT|ダイアログ#LOGPRINT]] `0.4.0`
+        - [[SLCTBOX|ダイアログ#SLCTBOX]] `0.5.0`
+        - [[POPUPMENU|ダイアログ#POPUPMENU]] `0.5.0`
+        - [[BALLOON|ダイアログ#BALLOON]] `0.5.0`
+        - [[FUKIDASI|ダイアログ#FUKIDASI]] `0.5.0`
     - [[配列関数]]
         - [[JOIN|配列関数#JOIN]] `0.3.0`
     - [[数学関数]]
