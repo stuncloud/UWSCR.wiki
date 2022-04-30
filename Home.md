@@ -13,8 +13,8 @@ Usage:
                                    スクリプトからはPARAM_STRで値を取得
   uwscr [(-r|--repl) [FILE]]     : Replを起動 (スクリプトを指定するとそれを実行してから起動)
   uwscr (-a|--ast) FILE          : スクリプトの構文木を出力
-  uwscr --ast-force FILE         : 構文エラーでも構文木を出力
   uwscr (-l|--lib) FILE          : スクリプトからuwslファイルを生成する
+  uwscr --ast-force FILE         : 構文エラーでも構文木を出力
   uwscr (-c|--code) CODE         : 渡された文字列を評価して実行する
   uwscr (-s|--settings) [OPTION] : 設定ファイル(settings.json)を開く
                         省略時     設定ファイルが存在しない場合は新規に作成する

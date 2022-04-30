@@ -47,6 +47,21 @@
         - [[POWERSHELL|システム関数#POWERSHELL]] `0.4.0`
         - [[PWSH|システム関数#PWSH]] `0.4.0`
         - [[type_of|システム関数#type_of]] 
+    - [[ファイル操作]]
+        - [[FOPEN|ファイル操作#FOPEN]] `0.6.0`
+        - [[FGET|ファイル操作#FGET]] `0.6.0`
+        - [[FPUT|ファイル操作#FPUT]] `0.6.0`
+        - [[FDELLINE|ファイル操作#FDELLINE]] `0.6.0`
+        - [[FCLOSE|ファイル操作#FCLOSE]] `0.6.0`
+        - [[READINI|ファイル操作#READINI]] `0.6.0`
+        - [[WRITEINI|ファイル操作#WRITEINI]] `0.6.0`
+        - [[DELETEINI|ファイル操作#DELETEINI]] `0.6.0`
+        - [[DELETEFILE|ファイル操作#DELETEFILE]] `0.6.0`
+        - [[GETDIR|ファイル操作#GETDIR]] `0.6.0`
+        - [[DROPFILE|ファイル操作#DROPFILE]] `未実装`
+        - [[ZIP|ファイル操作#ZIP]] `0.6.0`
+        - [[UNZIP|ファイル操作#UNZIP]] `0.6.0`
+        - [[ZIPITEMS|ファイル操作#ZIPITEMS]] `0.6.0`
     - [[ダイアログ]]
         - [[MSGBOX|ダイアログ#MSGBOX]] `0.4.0`
         - [[INPUT|ダイアログ#INPUT]] `0.4.0`
