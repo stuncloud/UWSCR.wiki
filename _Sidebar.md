@@ -8,6 +8,7 @@
         - [[LENGTH|文字列操作関数#LENGTH]] `0.2.0`
             - [[LENGTHB|文字列操作関数#LENGTHB]] `0.1.9`
             - [[LENGTHU|文字列操作関数#LENGTHU]] `0.1.9`
+            - [[LENGTHS|文字列操作関数#LENGTHS]] `0.7.0`
         - [[正規表現|文字列操作関数#正規表現]]
             - [[NEWRE|文字列操作関数#NEWRE]] `0.0.5`
             - [[REGEX|文字列操作関数#REGEX]] `0.0.5`
@@ -17,6 +18,19 @@
             - [[CHGMOJ|文字列操作関数#CHGMOJ]] `0.0.5`
         - [[FROMJSON|文字列操作関数#FROMJSON]] `0.1.2`
         - [[TOJSON|文字列操作関数#TOJSON]] `0.1.2`
+        - [[COPY|文字列操作関数#COPY]] `0.7.0`
+        - [[POS|文字列操作関数#POS]] `0.7.0`
+        - [[BETWEENSTR|文字列操作関数#BETWEENSTR]] `0.7.0`
+        - [[CHKNUM|文字列操作関数#CHKNUM]] `0.7.0`
+        - [[VAL|文字列操作関数#VAL]] `0.7.0`
+        - [[TRIM|文字列操作関数#TRIM]] `0.7.0`
+        - [[CHR|文字列操作関数#CHR]] `0.7.0`
+        - [[ASC|文字列操作関数#ASC]] `0.7.0`
+        - [[CHRB|文字列操作関数#CHRB]] `0.7.0`
+        - [[ASCB|文字列操作関数#ASCB]] `0.7.0`
+        - [[ISUNICODE|文字列操作関数#ISUNICODE]] `0.7.0`
+        - [[FORMAT|文字列操作関数#FORMAT]] `0.7.0`
+        - [[TOKEN|文字列操作関数#TOKEN]] `0.7.0`
     - [[ウィンドウ操作関数]]
         - [[GETID|ウィンドウ操作関数#GETID]] `0.0.4`
             - [[特定ウィンドウ指定|ウィンドウ操作関数#特定ウィンドウ指定]]
@@ -81,34 +95,36 @@
     - [[ブラウザ操作]]
         - [[BrowserControl|ブラウザ操作#BrowserControl]] `0.2.1`
         - [[Browserオブジェクト|ブラウザ操作#Browserオブジェクト]]
-            - [[プロパティ|ブラウザ操作#プロパティ]]
-                - [[document|ブラウザ操作#document]] `0.2.1`
-                - [[url|ブラウザ操作#url]] `0.2.1`
-                - [[source|ブラウザ操作#source]] `0.2.1`
-                - [[pageid|ブラウザ操作#pageid]] `0.2.1`
-            - [[メソッド|ブラウザ操作#メソッド]] 
-                - [[windowid|ブラウザ操作#windowid]] `0.2.1`
-                - [[navigate|ブラウザ操作#navigate]] `0.3.0`
-                - [[reload|ブラウザ操作#reload]] `0.3.0`
-                - [[wait|ブラウザ操作#wait]] `0.3.0`
-                - [[close|ブラウザ操作#close]] `0.2.1`
-                - [[gettabs|ブラウザ操作#gettabs]] `0.2.1`
-                - [[newtab|ブラウザ操作#newtab]] `0.2.1`
-                - [[switchtab|ブラウザ操作#switchtab]] `0.2.1`
-                - [[execute|ブラウザ操作#execute]] `0.2.1`
+            - [[Browserプロパティ|ブラウザ操作#Browserプロパティ]]
+                - [[Browser.document|ブラウザ操作#Browserdocument]] `0.2.1`
+                - [[Browser.url|ブラウザ操作#Browserurl]] `0.2.1`
+                - [[Browser.source|ブラウザ操作#Browsersource]] `0.2.1`
+                - [[Browser.pageid|ブラウザ操作#Browserpageid]] `0.2.1`
+            - [[Browserメソッド|ブラウザ操作#Browserメソッド]] 
+                - [[Browser.windowid|ブラウザ操作#Browserwindowid]] `0.2.1`
+                - [[Browser.navigate|ブラウザ操作#Browsernavigate]] `0.3.0`
+                - [[Browser.reload|ブラウザ操作#Browserreload]] `0.3.0`
+                - [[Browser.wait|ブラウザ操作#Browserwait]] `0.3.0`
+                - [[Browser.close|ブラウザ操作#Browserclose]] `0.2.1`
+                - [[Browser.gettabs|ブラウザ操作#Browsergettabs]] `0.2.1`
+                - [[Browser.newtab|ブラウザ操作#Browsernewtab]] `0.2.1`
+                - [[Browser.switchtab|ブラウザ操作#Browserswitchtab]] `0.2.1`
+                - [[Browser.execute|ブラウザ操作#Browserexecute]] `0.2.1`
         - [[Elementオブジェクト|ブラウザ操作#Elementオブジェクト]]
             - [[属性値の取得・変更|ブラウザ操作#属性値の取得・変更]] `0.2.1`
             - [[プロパティの取得・変更|ブラウザ操作#プロパティの取得・変更]] `0.2.1`
-            - [[メソッド|ブラウザ操作#メソッド]] 
-                - [[queryselector|ブラウザ操作#queryselector]] `0.2.1`
-                - [[queryselectorall|ブラウザ操作#queryselectorall]] `0.2.1`
-                - [[focus|ブラウザ操作#focus]] `0.2.1`
-                - [[input|ブラウザ操作#input]] `0.2.1`
-                - [[clear|ブラウザ操作#clear]] `0.2.1`
-                - [[setfile|ブラウザ操作#setfile]] `0.2.1`
-                - [[click|ブラウザ操作#click]] `0.2.1`
-                - [[select|ブラウザ操作#select]] `0.2.1`
-                - [[execute|ブラウザ操作#execute]] `0.2.1`
+            - [[Elementプロパティ|ブラウザ操作#Elementプロパティ]] 
+                - [[Element.parent|ブラウザ操作#Elementparent]] `0.2.1`
+            - [[Elementメソッド|ブラウザ操作#Elementメソッド]] 
+                - [[Element.queryselector|ブラウザ操作#Elementqueryselector]] `0.2.1`
+                - [[Element.queryselectorall|ブラウザ操作#Elementqueryselectorall]] `0.2.1`
+                - [[Element.focus|ブラウザ操作#Elementfocus]] `0.2.1`
+                - [[Element.input|ブラウザ操作#Elementinput]] `0.2.1`
+                - [[Element.clear|ブラウザ操作#Elementclear]] `0.2.1`
+                - [[Element.setfile|ブラウザ操作#Elementsetfile]] `0.2.1`
+                - [[Element.click|ブラウザ操作#Elementclick]] `0.2.1`
+                - [[Element.select|ブラウザ操作#Elementselect]] `0.2.1`
+                - [[Element.execute|ブラウザ操作#Elementexecute]] `0.2.1`
 - [[特殊変数]]
 - [[REPL]]
 - [[設定ファイル]]
