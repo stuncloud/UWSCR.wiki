@@ -84,8 +84,16 @@
         - [[POPUPMENU|ダイアログ#POPUPMENU]] `0.5.0`
         - [[BALLOON|ダイアログ#BALLOON]] `0.5.0`
         - [[FUKIDASI|ダイアログ#FUKIDASI]] `0.5.0`
-    - [[配列関数]]
-        - [[JOIN|配列関数#JOIN]] `0.3.0`
+    - [[配列操作]]
+        - [[JOIN|配列操作#JOIN]] `0.3.0`
+        - [[QSORT|配列操作#QSORT]] `0.8.0`
+        - [[REVERSE|配列操作#REVERSE]] `0.8.0`
+        - [[RESIZE|配列操作#RESIZE]] `0.8.0`
+        - [[SLICE|配列操作#SLICE]] `0.8.0`
+        - [[SPLIT|配列操作#SPLIT]] `0.8.0`
+        - [[CALCARRAY|配列操作#CALCARRAY]] `0.8.0`
+        - [[SETCLEAR|配列操作#SETCLEAR]] `0.8.0`
+        - [[SHIFTARRAY|配列操作#SHIFTARRAY]] `0.8.0`
     - [[数学関数]]
         - [[ISNAN|数学関数#ISNAN]] `0.1.6`
     - [[COMオブジェクト]]
