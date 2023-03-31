@@ -6,48 +6,12 @@
 
 # リリース予定
 
-## 0.10.0
-
-### リリース時期
-
-3月
-
-### 主な更新内容
-
-制御関数、数学関数の追加
-
-- SENSOR
-- LOCKHARDEX
-- LOCKHARD
-- SETHOTKEY
-- GETKEYSTATE
-- CPUUSERATE
-- POFF
-- GETTIME
-- SOUND
-- ARCTAN
-- ARCCOS
-- ARCSIN
-- TAN
-- COS
-- SIN
-- LOGN
-- LN
-- EXP
-- POWER
-- SQRT
-- ROUND
-- CEIL
-- INT
-- ZCUT
-- ABS
-- RANDOM
 
 ## 0.11.0
 
 ### リリース時期
 
-未定
+2023年4月
 
 ### 主な更新内容
 
@@ -73,4 +37,14 @@ COMオブジェクトの改善
 
 - def_dllの改修
 - struct (構造体) の改修
+
+## 0.14.0
+
+### リリース時期
+
+未定
+
+### 主な更新内容
+
+- GUI系の改善
 
