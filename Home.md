@@ -15,7 +15,11 @@
 
 ### 主な更新内容
 
-BrowserControlを拡張
+- 音声系関数
+    - SPEAK
+    - RECOSTATE
+    - DICTATE
+- BrowserControlを拡張
 
 ## 0.12.0
 
